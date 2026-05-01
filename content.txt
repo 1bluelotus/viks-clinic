@@ -1,0 +1,188 @@
+================================================================
+VIC'S CLINIC — FINAL PROJECT CONTENT REFERENCE
+GIT 598 | Viktor Vektor Ripperdoc Website
+================================================================
+
+
+----------------------------------------------------------------
+FONTS (Google Fonts)
+----------------------------------------------------------------
+Headings : Rajdhani
+Body      : Inter
+
+Import link (paste into <head> before your stylesheet):
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Rajdhani:wght@500;700&display=swap" rel="stylesheet">
+
+CSS usage:
+font-family: 'Rajdhani', sans-serif;   /* headings */
+font-family: 'Inter', sans-serif;       /* body text */
+
+
+----------------------------------------------------------------
+COLORS
+----------------------------------------------------------------
+--color-bg:               #0D0F12   /* page background */
+--color-surface:          #1A1E24   /* cards, surfaces */
+--color-accent-primary:   #00C2D1   /* cyan — headings, links, borders */
+--color-accent-secondary: #FF3B3B   /* red — prices, CTAs, hover states */
+--color-text:             #E8EDF2   /* body text */
+
+Contrast notes (all pass WCAG AA):
+  Cyan on Background  — 8.3:1
+  Red on Background   — 4.6:1  (use for large text/UI elements only, not small body text)
+  Text on Surface     — 11.2:1
+
+
+----------------------------------------------------------------
+HEADER
+----------------------------------------------------------------
+Logo/Company Name : Viktor Vektor Ripperdoc
+Nav Link 1        : Services        (links to #services)
+Nav Link 2        : Cyberware       (links to #cyberware)
+Nav Link 3        : Contact         (links to #contact)
+Search icon       : placeholder href="#"
+Account icon      : placeholder href="#"
+
+
+----------------------------------------------------------------
+HERO SECTION
+----------------------------------------------------------------
+Heading : Viktor Vektor — Night City's Most Trusted Ripperdoc
+
+Body    : Over thirty years cutting chrome in Watson. No corpo
+          overhead, no insurance forms, no questions asked.
+          Just clean work from someone who actually gives a damn.
+
+CTA Button : Book a Consultation  (links to #contact)
+
+
+----------------------------------------------------------------
+CONTENT SECTION 1 — ABOUT VIC
+id suggestion: services
+----------------------------------------------------------------
+Section Heading : The Ripperdoc Who Has Your Back
+
+Body : Viktor Vektor has been running his clinic out of Watson
+since before half of Night City was even built. A former boxer
+turned ripperdoc, Vic knows the human body as well as he knows
+chrome — and he knows how the two have to work together.
+Whether you're a first-timer looking for basic optical upgrades
+or a seasoned merc ready for a full borg conversion, Vic treats
+every client like family. Licensed, experienced, and discreet.
+
+--- Card 1 ---
+Image     : [your image here]
+Heading   : Optical Implants
+Body      : Precision ocular upgrades for enhanced vision,
+            threat detection, and netrunner compatibility.
+
+--- Card 2 ---
+Image     : [your image here]
+Heading   : Reflex Boosters
+Body      : Adrenal and neural accelerators for operators
+            who need every millisecond to count.
+
+--- Card 3 ---
+Image     : [your image here]
+Heading   : Skeletal & Muscular
+Body      : Full prosthetic and subdermal upgrades for
+            strength, durability, and endurance.
+
+
+----------------------------------------------------------------
+CONTENT SECTION 2 — CYBERWARE CATALOG
+id suggestion: cyberware
+----------------------------------------------------------------
+Section Heading : Available Cyberware
+
+Intro : Top-tier chrome, sourced and installed right. Everything
+in the catalog is fully vetted by Vic personally — no black
+market knockoffs, no cheap Maelstrom surplus.
+
+--- Product Card 1 ---
+Image    : [your image here]
+Heading  : Kiroshi "Hawk" Optical Implant
+Body     : Industry-standard ocular replacement with zoom
+           magnification, low-light enhancement, and threat
+           detection overlays. Compatible with most netrunner
+           rigs. The last set of eyes you'll ever need.
+Price    : €$12,500
+Button   : Request Installation
+
+--- Product Card 2 ---
+Image    : [your image here]
+Heading  : Militech "Apogee" Sandevistan
+Body     : Adrenal booster and reflex accelerator originally
+           developed for Militech special operations units.
+           Dilates perceived time, giving you a critical edge
+           in close-quarters situations. Not recommended for
+           users with existing cardiovascular implants.
+Price    : €$28,000
+Button   : Request Installation
+
+--- Product Card 3 ---
+Image    : [your image here]
+Heading  : Zetatech Gorilla Arms Mk.II
+Body     : Full prosthetic arm replacement with reinforced
+           titanium chassis and hydraulic grip amplifiers.
+           Capable of tearing through reinforced doors and
+           body armor alike. Calibrated for precision as much
+           as power — you won't lose the fine motor control.
+Price    : €$19,750
+Button   : Request Installation
+
+
+----------------------------------------------------------------
+CONTACT / FORM SECTION
+id suggestion: contact
+----------------------------------------------------------------
+Section Heading : Get in Touch
+
+--- Left Side ---
+Address  : 114 Megabuilding H4, Watson, Night City
+Phone    : (800) VIK-CHROME
+Hololink : vik@vektor.hololink
+Social icons : three placeholder href="#" links (NET directory)
+
+--- Form (right side) ---
+Action   : https://wp.zybooks.com/form-viewer.php
+Method   : POST
+All fields are required.
+
+Field 1  : Full Name          (type="text")
+Field 2  : Email              (type="email")
+Field 3  : Phone              (type="tel")
+Field 4  : Preferred Contact Method  (radio: Hololink | Phone)
+Field 5  : Tell Vic what you're looking for  (textarea)
+Button   : Submit
+
+
+----------------------------------------------------------------
+FOOTER
+----------------------------------------------------------------
+Newsletter label  : Stay in the loop — get updates on new
+                    chrome and clinic hours.
+Input placeholder : Your hololink address
+Button            : Subscribe  (placeholder href="#")
+
+Copyright : © 2077 Viktor Vektor Ripperdoc Clinic.
+            All rights reserved. Watson, Night City.
+
+
+----------------------------------------------------------------
+REQUIRED PAGE ELEMENTS (don't forget these!)
+----------------------------------------------------------------
+- Skip link at the very top of <body> linking to #main-content
+- Back to top link (fixed, lower-right corner) linking to #top
+- Favicon in <head>
+- id="top" on <body> or top of page for the back-to-top link
+- id="main-content" on <main> for the skip link
+- No inline CSS anywhere in the HTML
+- No JavaScript
+
+
+================================================================
+END OF CONTENT REFERENCE
+================================================================

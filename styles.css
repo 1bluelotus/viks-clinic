@@ -1,0 +1,781 @@
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+
+/* CUSTOM PROPERTIES */
+:root{
+    /* Colors */
+    --color-bg: #0d0f12;
+    --color-surface:#1a1e24;
+    --color-accent-primary: #00c2d1;
+    --color-accent-secondary: #ff3b3b;
+    --color-text: #e8edf2;
+    /* Fonts*/
+    --font-heading: 'Orbitron', sans-serif;
+    --font-body: 'Rajdhani', sans-serif;
+}
+
+/* BASE STYLES */
+body{
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+
+h1, h2{
+    text-transform: uppercase;
+}
+
+h1, h2, h3, h4{
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    border: 2px solid var(--color-accent-secondary);
+}
+
+header img{
+    border: none;
+}
+
+main{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+header, footer {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+#contact {
+    max-width: 840px;
+    margin: 0 auto;
+}
+
+/* SKIP LINK STYLES */
+#skip{
+    position: absolute;
+    top: auto;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+#skip:focus{
+    position: static;
+    width: auto;
+    height: auto;
+    font-family: var(--font-body);
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--color-bg);
+    outline: 4px solid var(--color-accent-primary);
+    background-color: var(--color-accent-primary);
+    outline-offset: 0;
+}
+
+#back-to-top{
+    position: fixed;
+    bottom: 1rem;
+    right: 1rem;
+    padding: 0.5rem 1rem;
+    background-color: var(--color-accent-primary);
+    color: var(--color-bg);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+#back-to-top:hover{
+    outline: 2px solid var(--color-accent-secondary);
+}
+
+#back-to-top:focus{
+    outline: 2px solid var(--color-accent-secondary);
+    outline-offset: 2px;
+}
+
+/* HEADER/MAIN/FOOTER STYLES */
+header, main, footer{
+    margin: 0 auto;
+}
+
+header{
+    padding: 2rem 1rem;
+    width: calc(100% - 2rem);
+    max-width: calc(1280px - 2rem);
+    background-color: var(--color-bg);
+    color: var(--color-accent-secondary);
+}
+
+footer{
+    padding: 2rem 1rem;
+    width: calc(100% - 2rem);
+    max-width: 840px;
+    background-color: var(--color-bg);
+    color: var(--color-accent-secondary);
+}
+
+
+header img{
+    height: 2rem;
+    width: auto;
+}
+
+header {
+    text-align: center;
+}
+
+.logo-group{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+main{
+    background-color: var(--color-bg);
+    width: 100%;
+}
+
+main img{
+    height:400px;
+    object-fit: cover;
+}
+
+/* CONTAINER STYLES */
+main > section{
+    padding: 1rem;
+}
+
+/* HEADING STYLES */
+h1, h2, h3{
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+h1{
+    font-size: 2.5rem;
+    margin: 0.5rem 0;
+    text-align: center;
+}
+
+h2{
+    font-size: 2rem;
+    margin: 0.75rem 0;
+    text-align: center;
+}
+
+h3{
+    font-size: 1.75rem;
+    margin: 1rem 0;
+}
+
+/* LINK STYLES */
+a{
+    display: block;
+    color: var(--color-accent-primary);
+    padding: 0.5rem 1rem;
+    text-align: center;
+}
+
+
+/* NAV STYLES */
+
+nav a{
+    text-decoration: none;
+    background-color: transparent;
+    color: var(--color-text);
+    margin: 1rem auto;
+    font-size: 2rem;
+    font-weight: 500;
+    max-width: calc(225px - 2.5rem);
+    border: 4px solid var(--color-accent-primary);
+    transition: all 300ms;
+}
+nav a:hover{
+    background-color: var(--color-accent-primary);
+    color: var(--color-text);
+}
+
+nav a:focus{
+    outline: 2px solid var(--color-accent-secondary);
+    outline-offset: 2px;
+}
+
+.account-search{
+    margin-top: 2rem;
+}
+
+.account-search a{
+    padding: 0;
+    display: inline-flex;
+    background-color: transparent;
+}
+
+.account-search a:focus{
+    outline: 2px solid var(--color-accent-primary);
+    outline-offset: 2px;
+}
+
+.account-search svg{
+    width: 3rem;
+    height: 3rem;
+    stroke-width: 1.5;
+    stroke: var(--color-accent-secondary);
+}
+
+/* HERO SECTION STYLES */
+
+#hero {
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)
+    ), url('images/background.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 60vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#hero a{
+    text-decoration: none;
+    background-color: transparent;
+    color: var(--color-text);
+    margin: 1rem auto;
+    font-size: 1.25rem;
+    font-weight: 500;
+    max-width: calc(225px - 2.5rem);
+    border: 4px solid var(--color-accent-secondary);
+}
+
+#hero a:hover{
+    background-color:var(--color-accent-secondary);
+    color: var(--color-text);
+}
+
+#hero a:focus{
+    outline: 2px solid var(--color-accent-primary);
+    outline-offset: 2px;
+}
+
+/* TO-DO: SERVICES STYLING */
+#services {
+    padding-top: 1rem;
+}
+
+#services div{
+    margin-bottom: 2rem;
+}
+
+#services > div{
+    border-left: 3px solid var(--color-accent-primary);
+    padding-left: 1rem;
+    font-size: 1.5rem;
+}
+
+#services h2{
+    text-align: left;
+    color: var(--color-accent-primary);
+}
+
+#services h3 {
+    text-align: center;
+    color: var(--color-accent-primary);
+}
+
+#services section{
+    margin-bottom: 2rem;
+}
+
+/* TO-DO: CATALOG STYLING */
+
+h2, h3{
+    color: var(--color-accent-primary);
+}
+
+.price-action{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price-action p{
+    color: var(--color-accent-primary);
+    font-weight: 700;
+    font-size: 1.5rem;
+}
+
+#cyberware a{
+    display: block;
+    text-decoration: none;
+    background-color: transparent;
+    color: var(--color-text);
+    margin: 1rem auto;
+    font-size: 1.5rem;
+    font-weight: 500;
+    max-width: calc(225px - 2.5rem);
+    border: 4px solid var(--color-accent-secondary);
+    transition: all 300ms;
+}
+#cyberware a:hover{
+    background-color: var(--color-accent-secondary);
+    color: var(--color-text);
+}
+
+#cyberware a:focus{
+    outline: 2px solid var(--color-accent-primary);
+    outline-offset: 2px;
+}
+
+/* TO-DO: CONTACT STYLING */
+
+address{
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+address a {
+    padding: 0;
+}
+
+address a:focus{
+    outline: 2px solid var(--color-accent-primary);
+    outline-offset: 2px;
+}
+
+address p, address a{
+    font-size: 1.25rem;
+    color: var(--color-accent-secondary);
+}
+
+.contact-item{
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+address svg{
+    width: 4rem;
+    height: 4rem;
+    stroke-width: 1;
+    stroke: var(--color-accent-primary);
+}
+
+form label{
+    display: block;
+    margin-top: 1.1rem;
+    color: var(--color-accent-primary);
+    font-family: var(--font-body);
+    font-size: 1.25rem;
+}
+
+form input, form textarea{
+    display: block;
+    width: 100%;
+}
+
+form input:focus, form textarea:focus{
+    outline: 2px solid var(--color-accent-secondary);
+    outline-offset: 2px;
+}
+
+
+fieldset{
+    margin-top: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    border: 2px solid var(--color-accent-primary);
+    padding: 0.5rem 1rem;
+}
+
+fieldset legend{
+    color: var(--color-accent-primary);
+    font-family: var(--font-body);
+    font-size: 1.25rem;
+}
+
+fieldset label{
+    display: inline;
+}
+
+.radio-option{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.radio-option label{
+    margin-top: 0;
+    display: inline;
+    vertical-align: middle;
+    white-space: nowrap;
+    font-size: 1rem;
+}
+
+form input, form textarea{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+form button{
+    margin-top: 1rem;
+    display: block;
+    text-decoration: none;
+    background-color: transparent;
+    color: var(--color-text);
+    font-size: 1.25rem;
+    font-weight: 300;
+    width: 100%;
+    border: 4px solid var(--color-accent-secondary);
+    transition: all 300ms;
+    font-family: var(--font-body);
+}
+
+form button:hover{
+    background-color: var(--color-accent-secondary);
+    color: var(--color-text);
+}
+
+form button:focus{
+    outline: 2px solid var(--color-accent-primary);
+    outline-offset: 2px;
+}
+/* TO-DO: FOOTER STYLING */
+
+footer{
+    text-align: center;
+}
+#socials {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 0.5rem;
+    margin: 1rem auto;
+    width: 275px;
+}
+
+footer svg{
+    stroke: var(--color-accent-primary);
+    width: 50px;
+    height: 50px;
+}
+
+
+footer a{
+    border-radius: 50%;
+    aspect-ratio: 1;
+    padding: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer a:hover{
+    background-color: var(--color-accent-primary);
+}
+
+footer a:focus{
+    outline: 1px solid var(--color-accent-secondary);
+    outline-offset: 2px;
+}
+
+footer a:hover svg{
+    stroke: var(--color-text);
+}
+
+form input, form textarea{
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+footer label{
+    display: block;
+    text-align: left;
+}
+
+footer input{
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    box-sizing: border-box;
+}
+
+footer input:focus{
+    outline: 2px solid var(--color-accent-primary);
+    outline-offset: 2px;
+}
+
+footer button {
+    display: block;
+    margin-left: auto;
+    margin-top: 0.5rem;
+    margin-bottom: 2rem;
+    text-decoration: none;
+    background-color: transparent;
+    color: var(--color-text);
+    font-size: 1rem;
+    font-weight: 300;
+    border: 2px solid var(--color-accent-secondary);
+    transition: all 300ms;
+    font-family: var(--font-body);
+}
+
+footer button:hover{
+    background-color: var(--color-accent-secondary);
+    color: var(--color-text);
+}
+
+footer button:focus{
+    outline: 2px solid var(--color-accent-primary);
+    outline-offset: 2px;
+}
+
+footer p{
+    font-size: 1rem;
+}
+
+/* TO-DO: MEDIA QUERIES */
+
+@media screen and (min-width: 834px){  
+
+    /* Title & Nav */
+
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .logo-group{
+        order: 1;
+        justify-content: flex-start;
+        margin: 0;
+    }  
+
+    .account-search{
+        order: 2;
+        display: flex;
+        gap: 1rem;
+        margin-top: 0;
+    }
+
+    nav{
+        order: 3;
+        width: 100%;
+    }
+
+    nav ul{
+        display: flex;
+        justify-content: center;
+        gap: 1rem;
+    }
+    nav a{
+        margin: 0;
+
+    }
+
+    /* Hero */
+    #hero p{
+        max-width: 600px;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    /* Services */
+    #services{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 2rem;
+    }
+
+    /* Catalog */
+    #cyberware p{
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    #cyberware > section{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    /* Contact */
+    #contact{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        gap: 2rem;
+    }
+
+    #contact h2{
+        grid-column: 1/-1;
+    }
+
+    /* Footer */
+
+    footer{
+        margin-top: 2rem;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: start;
+        gap: 2rem;
+    }
+
+    footer p{
+        grid-column: 1/-1;
+    }
+
+    .newsletter-group {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.5rem;
+        text-align: left;
+    }
+
+    .newsletter-group label {
+        width: 100%;
+        margin-top: 0;
+    }
+
+    .newsletter-group input {
+        margin-top: 0;
+        flex: 1;
+        min-width: 0;
+    }
+
+    footer .newsletter-group button {
+        display: inline-block; 
+        margin-top: 0;
+        margin-left: 0;
+        margin-bottom: 0;
+        width: auto;
+    }
+}
+
+@media screen and (min-width: 1440px){
+
+    /* Title & Nav */
+    header{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo-group{
+        order: 1;
+    }
+
+    nav{
+        width: auto;
+        order: 2;
+        margin-left: auto;
+        padding-right: 2rem;
+    }
+
+    nav ul{
+        display: flex;
+        gap: 1rem;
+    }
+    nav a{
+        margin: 0;
+    }
+
+    .account-search{
+        order: 3;
+    }
+
+    /* Hero */
+    #hero p{
+        max-width: 600px;
+        margin-top: 1rem;
+        margin-bottom: 1rem;
+    }
+
+    /* Services */
+    #services{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        gap: 2rem;
+    }
+
+    /* Catalog */
+
+    #cyberware > section{
+        display: block;
+    }
+
+    #cyberware p{
+        max-width: 600px;
+        margin: 0 auto;
+    }
+
+    #cyberware {
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 2rem;
+    }
+
+    #cyberware h2, #cyberware > p {
+        grid-column: 1 / -1;
+    }
+}
